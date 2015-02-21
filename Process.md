@@ -6,9 +6,9 @@ Languages: HTML/CSS, Bootstrap
 
 
 Process:
-~ Kayla - Research, Design, Troubleshooting
-~ Sarada - Research, HTML/CSS
-~ Emma - HTML/CSS, Bootstrap
-~ Jordan - HTML/CSS
-~ Catherine - Research, Design
-~ Niharika - HTML/CSS, Bootstrap
+*  Kayla - Research, Design, Troubleshooting
+*  Sarada - Research, HTML/CSS
+*  Emma - HTML/CSS, Bootstrap
+*  Jordan - HTML/CSS
+*  Catherine - Research, Design
+*  Niharika - HTML/CSS, Bootstrap
