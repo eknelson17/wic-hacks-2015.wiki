@@ -34,3 +34,7 @@
    [Latin words](http://archives.nd.edu/words.html)
 
  * History:
+
+   [Khan Academy videos](https://www.khanacademy.org/humanities/history)
+
+   [History Games](http://playinghistory.org)
