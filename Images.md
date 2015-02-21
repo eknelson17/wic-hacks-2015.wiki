@@ -19,19 +19,16 @@ Language:
 * ![Latin](http://img2.wikia.nocookie.net/__cb20130430224211/althistory/images/3/3d/SPQR_flag.png)
 
 Literature:
-* ![Reads]()
-*
-*
-*
+* ![Reads](http://images.clipartpanda.com/books-20clipart-books-for-clip-art-9.jpg)
+* ![Grammar](http://images.clipartpanda.com/vocabulary-clipart-la_phonics.gif)
 
 History:
-*
-*
-*
-*
+* ![American History]()
+* ![World History]()
+* ![Mythology]()
 
 Computing:
-*![C++](https://lh3.googleusercontent.com/-dC88w161rHA/AAAAAAAAAAI/AAAAAAAAAAk/LeG4jgOounk/photo.jpg)
+*
 *
 *
 *
