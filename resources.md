@@ -11,6 +11,10 @@
 
    [Math Games](http://www.coolmath-games.com)
 
+   [Math Practice](http://www.ixl.com/math/)
+
+   [Calculus Practice](http://www.calculus.org)
+
  * Science:
 
    [Virtual Surgery!](http://www.edheads.org)
