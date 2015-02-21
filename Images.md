@@ -7,7 +7,7 @@ Math:
 * ![HS Mathematics](http://cdni.wired.co.uk/1920x1280/k_n/maths_1.jpg)
 
 Science:
-* ![Earth Science](https://www.google.com/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&ved=0CAcQjRw&url=https%3A%2F%2Fwww.tumblr.com%2Ftagged%2Fmineral-rich&ei=OfzoVLT6J5GHNriagvgO&bvm=bv.86475890,d.cWc&psig=AFQjCNG7cbhfpXWJqeXwF2MJfbqHMdf2bg&ust=1424641462859475)
+* ![Earth Science](https://40.media.tumblr.com/168d776f9d4104a7c75295bf5a597853/tumblr_nfvt8vJUAB1sqtae5o1_500.jpg)
 * ![Biology] (http://bugguide.net/images/raw/Y0V/QLS/Y0VQLSEQB0EQ10NQ1KIK305KJ05QNKZKWKHK6K0K6K6Q6KRKNKQKWK5Q104Q6KKKV0HK9KEQA00KV0.jpg)
 * ![Chemistry](http://www.mrcjcs.com/tubes.jpg)
 * ![Physics](http://1.bp.blogspot.com/-CS-sETY4R_U/T_XYY6uculI/AAAAAAAAGHE/vhLjX-Vmmdo/s1600/science_physics.gif)
