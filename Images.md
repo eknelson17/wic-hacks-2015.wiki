@@ -20,7 +20,7 @@ Language:
 
 Literature:
 * ![Reads](http://www.smartsheet.com/sites/default/files/haymaker/books.jpg)
-* ![Grammar](http://img3.wikia.nocookie.net/__cb20110822142453/educationandparentinvolvement/images/7/7d/625_-_BookShelf_-_Seamless_Texture.jpg)
+* ![Grammar](http://www.gladsbuy.com/media/catalog/product/cache/1/image/cd183fc3b28bbe2685bb0b4f2a628e4d/H/Y/HY-CM-2603_Arranged-in-neat-retro-bookshelf.jpgg)
 
 History:
 * ![American History](http://www.newrepublic.com/sites/default/files/migrated/1812-Jackson.jpg)
