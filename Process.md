@@ -10,5 +10,5 @@ Process:
 *  Sarada - Research, HTML/CSS
 *  Emma - HTML/CSS, Bootstrap
 *  Jordan - HTML/CSS
-*  Catherine - Research, Design
+*  Catherine - Info/writing
 *  Niharika - HTML/CSS, Bootstrap
