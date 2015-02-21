@@ -5,7 +5,7 @@
 
    [Grammar Practice](http://classroom.jc-schools.net/basic/la-grammar.html)
 
-    [Citation Help](http://www.easybib.com)
+   [Citation Help](http://www.easybib.com)
 
 *Math:
 
