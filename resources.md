@@ -21,7 +21,7 @@
 
    [Science News](http://www.sciencedaily.com)
 
-   [Science Study Materials](http://www.cliffsnotes.com/sciences)
+   [Science Study Materials (Cliff Notes)](http://www.cliffsnotes.com/sciences)
 
  * Computing:
 
