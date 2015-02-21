@@ -9,6 +9,8 @@
 
 *Math:
 
+   [Math Games](http://www.coolmath-games.com)
+
 *Science:
 
    [Virtual Surgery!](http://www.edheads.org)
