@@ -1,6 +1,6 @@
 Home Page:
-* Title
-* Tagline
+* Title: "WeSearch"
+* Tagline: "Resources Made Easy"
 * 'START HERE'
 * Sponsored by WiC Hacks Logo
 
