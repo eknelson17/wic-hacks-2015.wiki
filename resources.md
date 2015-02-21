@@ -1,18 +1,19 @@
-*Subjects
 
-Literature: 
+*Literature: 
     [Opposing Viewpoints](http://solutions.cengage.com/InContext/Opposing-Viewpoints/)
+
     [Grammar Practice](http://classroom.jc-schools.net/basic/la-grammar.html)
 
-Math:
+*Math:
 
-Science:
+*Science:
    [Virtual Surgery!](http://www.edheads.org)
+
    [Science News](http://www.sciencedaily.com)
 
-Computing:
+*Computing:
 
-World Languages:
+*World Languages:
 
    [Spanish flashcards](http://solutions.cengage.com/InContext/Opposing-Viewpoints/)
 
@@ -22,4 +23,4 @@ World Languages:
 
    [Latin words](http://archives.nd.edu/words.html)
 
-History:
+*History:
