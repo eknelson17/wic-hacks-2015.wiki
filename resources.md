@@ -1,12 +1,16 @@
 
 *Literature: 
+
     [Opposing Viewpoints](http://solutions.cengage.com/InContext/Opposing-Viewpoints/)
 
     [Grammar Practice](http://classroom.jc-schools.net/basic/la-grammar.html)
 
+    [Citation Help](http://www.easybib.com)
+
 *Math:
 
 *Science:
+
    [Virtual Surgery!](http://www.edheads.org)
 
    [Science News](http://www.sciencedaily.com)
