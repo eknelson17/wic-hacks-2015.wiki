@@ -6,9 +6,9 @@ Tech Resources: HTML/CSS, Bootstrap, Sass, SublimeText
 
 
 Process:
-*  Kayla - Research, Design, Troubleshooting
-*  Sarada - Research, HTML/CSS
-*  Emma - HTML/CSS, Bootstrap
-*  Jordan - HTML/CSS
-*  Catherine - Info/writing
-*  Niharika - HTML/CSS, Bootstrap
+*  Kayla - Project Lead
+*  Emma - Tech Lead
+*  Sarada - Research, Coder
+*  Jordan - Coder
+*  Catherine - Text Lead
+*  Niharika - Coder
