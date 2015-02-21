@@ -19,8 +19,8 @@ Language:
 * ![Latin](http://img2.wikia.nocookie.net/__cb20130430224211/althistory/images/3/3d/SPQR_flag.png)
 
 Literature:
-* ![Reads](https://40.media.tumblr.com/168d776f9d4104a7c75295bf5a597853/tumblr_nfvt8vJUAB1sqtae5o1_500.jpg)
-* ![Grammar](http://images.clipartpanda.com/vocabulary-clipart-la_phonics.gif)
+* ![Reads](http://www.smartsheet.com/sites/default/files/haymaker/books.jpg)
+* ![Grammar](http://img3.wikia.nocookie.net/__cb20110822142453/educationandparentinvolvement/images/7/7d/625_-_BookShelf_-_Seamless_Texture.jpg)
 
 History:
 * ![American History](http://www.newrepublic.com/sites/default/files/migrated/1812-Jackson.jpg)
