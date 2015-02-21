@@ -11,15 +11,15 @@
 
    [Math Games](http://www.coolmath-games.com)
 
-*Science:
+ * Science:
 
    [Virtual Surgery!](http://www.edheads.org)
 
    [Science News](http://www.sciencedaily.com)
 
-*Computing:
+ * Computing:
 
-*World Languages:
+ * World Languages:
 
    [Spanish flashcards](http://solutions.cengage.com/InContext/Opposing-Viewpoints/)
 
@@ -29,4 +29,4 @@
 
    [Latin words](http://archives.nd.edu/words.html)
 
-*History:
+ * History:
