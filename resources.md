@@ -1,9 +1,9 @@
 
-*Literature: 
+*Literature:
 
-    [Opposing Viewpoints](http://solutions.cengage.com/InContext/Opposing-Viewpoints/) 
+   [Opposing Viewpoints](http://solutions.cengage.com/InContext/Opposing-Viewpoints/)
 
-    [Grammar Practice](http://classroom.jc-schools.net/basic/la-grammar.html) 
+   [Grammar Practice](http://classroom.jc-schools.net/basic/la-grammar.html)
 
     [Citation Help](http://www.easybib.com)
 
