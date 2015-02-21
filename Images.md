@@ -29,6 +29,6 @@ History:
 
 Computing:
 * ![Ruby] (https://pbs.twimg.com/profile_images/1840321180/openruby_1x1.jpg)
-*
+* ![C++] (http://digitalhub.darwin.nt.gov.au/wp-content/uploads/2014/08/C++-unofficial.sh-600x600-500x500.png)
 *
 *
