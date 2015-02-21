@@ -25,6 +25,8 @@
 
    [Science Study Materials (Cliff Notes)](http://www.cliffsnotes.com/sciences)
 
+   [Science games] (http://www.learninggamesforkids.com/science_games.html)
+
  * Computing:
 
    [Code Academy](http://www.codecademy.com)
