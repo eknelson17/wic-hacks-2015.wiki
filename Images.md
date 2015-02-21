@@ -28,7 +28,7 @@ History:
 * ![Mythology]()
 
 Computing:
-* ![Ruby](https://www.google.com/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&ved=0CAcQjRw&url=https%3A%2F%2Fgithub.com%2Fruby%2Fruby&ei=2-zoVKHCKoHXggTDvoPIBw&bvm=bv.86475890,d.cWc&psig=AFQjCNFiNLWnJwr2MFvFwwePsTQmCu0zYw&ust=1424637531300325)
+* ![Ruby] (https://pbs.twimg.com/profile_images/669114009/Logo_of_Ruby_Taiwan_400x400.gif)
 *
 *
 *
