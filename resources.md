@@ -35,6 +35,8 @@
 
    [Latin words](http://archives.nd.edu/words.html)
 
+   [Italian Flashcards](http://www.studystack.com/Italian)
+
  * History:
 
    [Khan Academy videos](https://www.khanacademy.org/humanities/history)
