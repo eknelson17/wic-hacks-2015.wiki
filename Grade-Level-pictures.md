@@ -8,8 +8,8 @@
 
 *7-8
 
-![middle school] ()
+![middle school] (http://d2tq98mqfjyz2l.cloudfront.net/image_cache/1359305717253387.jpg)
 
 *High School
 
-![high school] (https://princepality.files.wordpress.com/2012/03/p-love1.jpg)
+![high school] (http://thenonconsumeradvocate.com/wp-content/uploads/2012/10/6969823_f520.jpg)
