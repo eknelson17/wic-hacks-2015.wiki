@@ -1,5 +1,5 @@
 
-*Literature:
+ * Literature:
 
    [Opposing Viewpoints](http://solutions.cengage.com/InContext/Opposing-Viewpoints/)
 
@@ -7,7 +7,7 @@
 
    [Citation Help](http://www.easybib.com)
 
-*Math:
+ * Math:
 
    [Math Games](http://www.coolmath-games.com)
 
