@@ -8,6 +8,7 @@ Math:
 
 Science:
    [Virtual Surgery!](http://www.edheads.org)
+   [Science News](http://www.sciencedaily.com)
 
 Computing:
 
