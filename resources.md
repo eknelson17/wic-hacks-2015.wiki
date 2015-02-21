@@ -40,3 +40,5 @@
    [Khan Academy videos](https://www.khanacademy.org/humanities/history)
 
    [History Games](http://playinghistory.org)
+
+   [History Materials for Kids](http://www.historyforkids.net)
