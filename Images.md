@@ -24,8 +24,8 @@ Literature:
 
 History:
 * ![American History]()
-* ![World History]()
-* ![Mythology]()
+* ![World History](http://mrgoethals.weebly.com/uploads/1/6/5/4/16542680/6465901_orig.jpg)
+* ![Mythology](http://www.mrdonn.org/greece_apollo.gif)
 
 Computing:
 * ![Ruby] ()
