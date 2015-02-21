@@ -20,7 +20,7 @@ Language:
 
 Literature:
 * ![Reads](http://www.smartsheet.com/sites/default/files/haymaker/books.jpg)
-* ![Grammar](http://www.gladsbuy.com/media/catalog/product/cache/1/image/cd183fc3b28bbe2685bb0b4f2a628e4d/H/Y/HY-CM-2603_Arranged-in-neat-retro-bookshelf.jpgg)
+* ![Grammar](http://www.gladsbuy.com/media/catalog/product/cache/1/image/cd183fc3b28bbe2685bb0b4f2a628e4d/H/Y/HY-CM-2603_Arranged-in-neat-retro-bookshelf.jpg)
 
 History:
 * ![American History](http://www.newrepublic.com/sites/default/files/migrated/1812-Jackson.jpg)
