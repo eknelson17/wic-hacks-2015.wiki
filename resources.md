@@ -25,6 +25,14 @@
 
  * Computing:
 
+   [Code Academy](http://www.codecademy.com)
+
+   [Try Ruby](http://tryruby.org/levels/1/challenges/0)
+
+   [Learn C++](http://www.learncpp.com)
+
+   [What is Programming?](https://msdn.microsoft.com/en-us/library/ms172579(v=vs.90).aspx)
+
  * World Languages:
 
    [Spanish flashcards](http://solutions.cengage.com/InContext/Opposing-Viewpoints/)
