@@ -23,7 +23,7 @@ Literature:
 * ![Grammar](http://images.clipartpanda.com/vocabulary-clipart-la_phonics.gif)
 
 History:
-* ![American History]()
+* ![American History](http://www.newrepublic.com/sites/default/files/migrated/1812-Jackson.jpg)
 * ![World History](http://mrgoethals.weebly.com/uploads/1/6/5/4/16542680/6465901_orig.jpg)
 * ![Mythology](http://www.mrdonn.org/greece_apollo.gif)
 
