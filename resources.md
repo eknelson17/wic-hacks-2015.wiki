@@ -21,6 +21,8 @@
 
    [Science News](http://www.sciencedaily.com)
 
+   [Science Study Materials](http://www.cliffsnotes.com/sciences)
+
  * Computing:
 
  * World Languages:
