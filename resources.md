@@ -7,6 +7,8 @@
 
    [Citation Help](http://www.easybib.com)
 
+   [Spelling games] (http://www.funbrain.com/spell/)
+
  * Math:
 
    [Math Games](http://www.coolmath-games.com)
