@@ -31,7 +31,7 @@ History:
 *
 
 Computing:
-*[C++](https://lh3.googleusercontent.com/-dC88w161rHA/AAAAAAAAAAI/AAAAAAAAAAk/LeG4jgOounk/photo.jpg)
+*![C++](https://lh3.googleusercontent.com/-dC88w161rHA/AAAAAAAAAAI/AAAAAAAAAAk/LeG4jgOounk/photo.jpg)
 *
 *
 *
