@@ -8,7 +8,7 @@
 
 *7-8
 
-![middle school] (http://d2tq98mqfjyz2l.cloudfront.net/image_cache/1359305717253387.jpg)
+![middle school] (http://cstrips.bitstrips.com/HC9M0_X7SQ.png)
 
 *High School
 
