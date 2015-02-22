@@ -37,6 +37,8 @@
 
    [What is Programming?](https://msdn.microsoft.com/en-us/library/ms172579(v=vs.90).aspx)
 
+   [Hour of Code--basic coding] (http://hourofcode.com/us)
+
  * World Languages:
 
    [Spanish flashcards](http://solutions.cengage.com/InContext/Opposing-Viewpoints/)
