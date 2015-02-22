@@ -13,6 +13,8 @@
 
    K3 and 4-6 [Math Games](http://www.coolmath-games.com)
 
+   4-6 [Resources](http://www.eworkshop.on.ca/edu/resources/guides/guide_patterning_and_algebra_456.pdf)
+
    all grades [Math Practice](http://www.ixl.com/math/)
 
    HS [Calculus Practice](http://www.calculus.org)
