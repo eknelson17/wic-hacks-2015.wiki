@@ -19,6 +19,13 @@
 
    HS [Calculus Practice](http://www.calculus.org)
 
+   HS [Study and Practice ~ all subjects](http://www.wolframalpha.com/)
+
+   HS [Calculus Resources ~ Tutorials and reteaching](http://tutorial.math.lamar.edu/problems/calci/calci.aspx)
+
+   HS [Trig Tutorials and Practice](http://tutorial.math.lamar.edu/Extras/AlgebraTrigReview/AlgebraTrigIntro.aspx)
+
+
  * Science:
 
    4-6 to HS [Virtual Surgery](http://www.edheads.org)
