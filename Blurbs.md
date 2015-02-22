@@ -1,6 +1,6 @@
- * What is weSource
+ * What is weSource?
 
-
+weSource is a user interface designed to help students navigate to websites that provide study sources, research materials, and games for various topics.
 
  * How it Started
 
@@ -18,4 +18,3 @@ There will be no more scouring the internet for good educational websites! weSou
  * What programs were used to create weSource?
 
 weSource was made using HTML, Bootstrap, Sass, and SublimeText.
-
