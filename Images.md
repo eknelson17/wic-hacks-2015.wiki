@@ -36,7 +36,7 @@ History:
 * ![Mythology](http://www.mrdonn.org/greece_apollo.gif)
 
 Computing:
-* ![Ruby] ()
+* ![generic computing] (https://lh6.googleusercontent.com/-zHAhxn8cwI8/UTGlCSb3wSI/AAAAAAAAFXc/aJGebncrCVM/s506/calm.png)
 * ![C++] (http://digitalhub.darwin.nt.gov.au/wp-content/uploads/2014/08/C++-unofficial.sh-600x600-500x500.png)
 * ![octocat] (https://fleep.io/blog/wp-content/uploads/2014/07/github_icon.png)
 *
