@@ -39,6 +39,8 @@
 
    [Hour of Code--basic coding] (http://hourofcode.com/us)
 
+   [Pure Epic] (http://codecombat.com)
+
  * World Languages:
 
    [Spanish flashcards](http://solutions.cengage.com/InContext/Opposing-Viewpoints/)
