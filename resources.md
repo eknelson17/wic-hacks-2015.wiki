@@ -1,33 +1,33 @@
 
  * Literature:
 
-   [Opposing Viewpoints](http://solutions.cengage.com/InContext/Opposing-Viewpoints/)
+   [Opposing Viewpoints--HS](http://solutions.cengage.com/InContext/Opposing-Viewpoints/)
 
-   [Grammar Practice](http://classroom.jc-schools.net/basic/la-grammar.html)
+   [Grammar Practice--all grades](http://classroom.jc-schools.net/basic/la-grammar.html)
 
-   [Citation Help](http://www.easybib.com)
+   [Citation Help--MS and HS](http://www.easybib.com)
 
-   [Spelling games] (http://www.funbrain.com/spell/)
+   [Spelling games--K3 and 4-6] (http://www.funbrain.com/spell/)
 
  * Math:
 
-   [Math Games](http://www.coolmath-games.com)
+   [Math Games--K3 and 4-6](http://www.coolmath-games.com)
 
-   [Math Practice](http://www.ixl.com/math/)
+   [Math Practice--all grades](http://www.ixl.com/math/)
 
-   [Calculus Practice](http://www.calculus.org)
+   [Calculus Practice--HS](http://www.calculus.org)
 
  * Science:
 
-   [Virtual Surgery!](http://www.edheads.org)
+   [Virtual Surgery!--4-6 to HS](http://www.edheads.org)
 
-   [Science News](http://www.sciencedaily.com)
+   [Science News--MS and HS](http://www.sciencedaily.com)
 
-   [Science Study Materials (Cliff Notes)](http://www.cliffsnotes.com/sciences)
+   [Science Study Materials (Cliff Notes)--MS and HS](http://www.cliffsnotes.com/sciences)
 
-   [Science games] (http://www.learninggamesforkids.com/science_games.html)
+   [Science games--all grades] (http://www.learninggamesforkids.com/science_games.html)
 
- * Computing:
+ * Computing (MS to HS):
 
    [Code Academy](http://www.codecademy.com)
 
@@ -45,7 +45,7 @@
 
    [Pure Epic] (http://codecombat.com)
 
- * World Languages:
+ * World Languages (MS to HS):
 
    [Spanish flashcards](http://solutions.cengage.com/InContext/Opposing-Viewpoints/)
 
@@ -73,8 +73,8 @@
 
  * History:
 
-   [Khan Academy videos](https://www.khanacademy.org/humanities/history)
+   [Khan Academy videos--MS and HS](https://www.khanacademy.org/humanities/history)
 
-   [History Games](http://playinghistory.org)
+   [History Games--all games](http://playinghistory.org)
 
-   [History Materials for Kids](http://www.historyforkids.net)
+   [History Materials for Kids--K3 and 4-6](http://www.historyforkids.net)
