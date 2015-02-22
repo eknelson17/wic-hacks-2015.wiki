@@ -101,6 +101,8 @@ k-3 resouces [Scholastic's Guide to Kindergarten](http://www.scholastic.com/pare
 
    [Learn German ~ Common Phrases](https://www.youtube.com/watch?v=VHCUn_byhA8)
 
+   [Visual Latin ~ Video](https://www.youtube.com/watch?v=Xm5BJZc8GI8)
+
  * History:
 
    K3 to 4-6 [Geography for Kids] (http://www.ducksters.com/geography/)
