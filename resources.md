@@ -12,6 +12,8 @@ k-3 resouces [Scholastic's Guide to Kindergarten](http://www.scholastic.com/pare
 
    K3 and 4-6 [Resources all subjects](http://www.azed.gov/standards-practices/)
 
+   HS Literature [HS Games](http://dynamo.dictionary.com/high-school-literature-games)
+
  * Math:
 
    MS [pre-algebra practice] (http://www.mathplanet.com/education/pre-algebra)
