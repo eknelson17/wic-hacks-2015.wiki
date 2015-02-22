@@ -41,13 +41,23 @@
 
    [Spanish flashcards](http://solutions.cengage.com/InContext/Opposing-Viewpoints/)
 
+   [Spanish games] (http://www.education.vic.gov.au/languagesonline/spanish/spanish.htm)
+
    [French Flashcards](http://www.studystack.com/French)
+
+   [French games] (http://www.education.vic.gov.au/languagesonline/french/french.htm)
 
    [German Flashcards](http://www.studystack.com/German)
 
+   [German games] (http://www.education.vic.gov.au/languagesonline/german/german.htm)
+
    [Latin words](http://archives.nd.edu/words.html)
 
+   [Latin games] (http://www.vocabulary.co.il/latin-learning-games/)
+
    [Italian Flashcards](http://www.studystack.com/Italian)
+
+   [Italian games] (http://www.education.vic.gov.au/languagesonline/italian/italian.htm)
 
  * History:
 
