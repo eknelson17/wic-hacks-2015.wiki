@@ -32,6 +32,8 @@
 
  * Science:
 
+   K-3 [Science experiments] (http://www.education.com/activity/kindergarten/science/)
+
    4-6 to HS [Virtual Surgery](http://www.edheads.org)
 
    MS and HS [Science News](http://www.sciencedaily.com)
