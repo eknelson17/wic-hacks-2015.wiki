@@ -14,6 +14,8 @@ k-3 resouces [Scholastic's Guide to Kindergarten](http://www.scholastic.com/pare
 
  * Math:
 
+   MS [pre-algebra practice] (http://www.mathplanet.com/education/pre-algebra)
+
    K3 and 4-6 [Math Games](http://www.coolmath-games.com)
 
    4-6 [Resources](http://www.eworkshop.on.ca/edu/resources/guides/guide_patterning_and_algebra_456.pdf)
