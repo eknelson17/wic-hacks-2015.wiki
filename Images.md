@@ -18,7 +18,7 @@ Science:
 
 Language:
 
-* ! [generic language] (http://www.baylor.edu/content/imglib/2/0/4/7/204708.jpg)
+* ![generic language] (http://www.baylor.edu/content/imglib/2/0/4/7/204708.jpg)
 * ![Spanish](http://static.donquijote.org/images/culture/spanish_flag2.jpg)
 * ![French](http://www.foreignstudents.com/sites/default/files/webfm/France-flag_0.jpg)
 * ![German](http://upload.wikimedia.org/wikipedia/en/thumb/b/ba/Flag_of_Germany.svg/1280px-Flag_of_Germany.svg.png)
