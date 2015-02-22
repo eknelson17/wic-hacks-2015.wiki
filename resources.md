@@ -89,6 +89,8 @@ k-3 resouces [Scholastic's Guide to Kindergarten](http://www.scholastic.com/pare
 
    [Roman culture] (http://www.crystalinks.com/romeculture.html)
 
+   [Spanish Phrases Video](https://www.youtube.com/watch?v=PF-mO4YgCPI)
+
  * History:
 
    MS and HS [Khan Academy videos](https://www.khanacademy.org/humanities/history)
