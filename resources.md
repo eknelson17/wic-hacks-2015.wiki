@@ -58,6 +58,8 @@
 
    [Pure Epic] (http://codecombat.com)
 
+   All Languages [Microsoft Virtual Academy Training](http://www.microsoftvirtualacademy.com/)
+
  * World Languages (MS to HS):
 
    [Spanish flashcards](http://www.studystack.com/Spanish)
