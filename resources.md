@@ -36,6 +36,8 @@ k-3 resouces [Scholastic's Guide to Kindergarten](http://www.scholastic.com/pare
 
    HS [Geometry Video](https://www.youtube.com/watch?v=KaEGETMKQKs)
 
+   HS [Trigonometry Video](https://www.youtube.com/watch?v=9OBvVbUMW9Q)
+
 
  * Science:
 
