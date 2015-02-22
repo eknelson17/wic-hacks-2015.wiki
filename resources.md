@@ -63,6 +63,8 @@ k-3 resouces [Scholastic's Guide to Kindergarten](http://www.scholastic.com/pare
 
    All Languages [Microsoft Virtual Academy Training](http://www.microsoftvirtualacademy.com/)
 
+   Python Video [Microsoft Virtual Academy Python for Beginners](http://www.microsoftvirtualacademy.com/training-courses/introduction-to-programming-with-python)
+
  * World Languages (MS to HS):
 
    [Spanish flashcards](http://www.studystack.com/Spanish)
