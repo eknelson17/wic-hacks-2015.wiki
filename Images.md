@@ -1,9 +1,11 @@
 ![Sponsor](https://pbs.twimg.com/profile_images/431474356581969920/VktFAtVF_400x400.png)
 
 Math: 
+
+* ![generic math] (http://cloud.graphicleftovers.com/25546/1428896/art-tree-with-math-symbols-for-your-design.jpg)
 * ![K-3 Mathematics](http://mathandreadinghelp.org/cimages/multimages/26/math-tablet-computer.jpg)
-* ![4-6 Mathematics](http://
-* ![7-8 Mathematics](http://
+* ![4-6 Mathematics](http://ecx.images-amazon.com/images/I/61SsE%2BdTHBL._SS500_.jpg)
+* ![7-8 Mathematics](http://corporategiftsmozambique.com/images/Staedtler-Geometry-Set-in-Metal-Box-557-10.jpg)
 * ![HS Mathematics](http://cdni.wired.co.uk/1920x1280/k_n/maths_1.jpg)
 
 Science:
@@ -15,6 +17,8 @@ Science:
 * ![Physics](http://1.bp.blogspot.com/-CS-sETY4R_U/T_XYY6uculI/AAAAAAAAGHE/vhLjX-Vmmdo/s1600/science_physics.gif)
 
 Language:
+
+* ! [generic language] (http://www.baylor.edu/content/imglib/2/0/4/7/204708.jpg)
 * ![Spanish](http://static.donquijote.org/images/culture/spanish_flag2.jpg)
 * ![French](http://www.foreignstudents.com/sites/default/files/webfm/France-flag_0.jpg)
 * ![German](http://upload.wikimedia.org/wikipedia/en/thumb/b/ba/Flag_of_Germany.svg/1280px-Flag_of_Germany.svg.png)
