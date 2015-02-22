@@ -1,5 +1,7 @@
  * About (Front Page)
 
+Students now need to only know one website for their learning...weSource!
+
 
  * What is weSource?
 
