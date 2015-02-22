@@ -1,6 +1,6 @@
  * About (Front Page)
 
-Students now need to only know one website for their learning...weSource!
+Students now need to know only one website for their learning...weSource!
 
 
  * What is weSource?
