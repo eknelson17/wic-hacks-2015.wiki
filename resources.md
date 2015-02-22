@@ -9,6 +9,8 @@
 
    K3 and 4-6 [Spelling games] (http://www.funbrain.com/spell/)
 
+   K3 and 4-6 [Resources all subjects](http://www.azed.gov/standards-practices/)
+
  * Math:
 
    K3 and 4-6 [Math Games](http://www.coolmath-games.com)
