@@ -93,6 +93,8 @@ k-3 resouces [Scholastic's Guide to Kindergarten](http://www.scholastic.com/pare
 
    [Spanish Phrases Video](https://www.youtube.com/watch?v=PF-mO4YgCPI)
 
+   [Learn French](https://www.youtube.com/watch?v=I7SgUKAfwX0#t=23)
+
  * History:
 
    K3 to 4-6 [Geography for Kids] (http://www.ducksters.com/geography/)
