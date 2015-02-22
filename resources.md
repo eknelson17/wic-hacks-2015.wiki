@@ -47,7 +47,7 @@
 
  * World Languages (MS to HS):
 
-   [Spanish flashcards](http://solutions.cengage.com/InContext/Opposing-Viewpoints/)
+   [Spanish flashcards](http://www.studystack.com/Spanish)
 
    [Spanish games] (http://www.education.vic.gov.au/languagesonline/spanish/spanish.htm)
 
