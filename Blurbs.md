@@ -1,3 +1,6 @@
+ * About (Front Page)
+
+
  * What is weSource?
 
 weSource is a user interface designed to help students navigate to websites that provide study sources, research materials, and games for various topics.
