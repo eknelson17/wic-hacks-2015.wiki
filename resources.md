@@ -33,7 +33,11 @@
 
    [Try Ruby](http://tryruby.org/levels/1/challenges/0)
 
+   [Ruby docs] (http://ruby-doc.org)
+
    [Learn C++](http://www.learncpp.com)
+
+   [C++ docs] (https://gcc.gnu.org/onlinedocs/libstdc++/)
 
    [What is Programming?](https://msdn.microsoft.com/en-us/library/ms172579(v=vs.90).aspx)
 
