@@ -1,19 +1,19 @@
-What is weSource
+ * What is weSource
 
-*How it Started
+ * How it Started
 
 With the simple idea of compiling a source of educational links for students, weTech presents weSource. This website is designed to lead students to helpful websites based on their grade and the course that they select. weSource also aims at exposing students to programming: the site provides links to both a general overview of programming itself as well as a couple tutorials in basic programming languages.
 
 
-*Who is weSource for?
+ * Who is weSource for?
 
 weSource is designed for those students, or those who want to deepen their knowledge. This site provides links for games, studying, and good research websites.
 
-*What is the advantage to using weSource?
+ * What is the advantage to using weSource?
 
 There will be no more scouring the internet for good educational websites! weSource provides links to a few quality websites that will help you in your studies.
 
-*What programs were used to create weSource?
+ * What programs were used to create weSource?
 
 weSource was made using HTML, Bootstrap, Sass, and SublimeText.
 
