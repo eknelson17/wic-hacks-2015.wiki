@@ -7,6 +7,8 @@ Math:
 * ![HS Mathematics](http://cdni.wired.co.uk/1920x1280/k_n/maths_1.jpg)
 
 Science:
+
+* ![generic science] (http://www.nisd.net/sites/default/files/graphics/science.jpg)
 * ![Earth Science](https://40.media.tumblr.com/168d776f9d4104a7c75295bf5a597853/tumblr_nfvt8vJUAB1sqtae5o1_500.jpg)
 * ![Biology] (http://bugguide.net/images/raw/Y0V/QLS/Y0VQLSEQB0EQ10NQ1KIK305KJ05QNKZKWKHK6K0K6K6Q6KRKNKQKWK5Q104Q6KKKV0HK9KEQA00KV0.jpg)
 * ![Chemistry](http://www.mrcjcs.com/tubes.jpg)
@@ -23,6 +25,8 @@ Literature:
 * ![Grammar](http://www.gladsbuy.com/media/catalog/product/cache/1/image/cd183fc3b28bbe2685bb0b4f2a628e4d/H/Y/HY-CM-2603_Arranged-in-neat-retro-bookshelf.jpg)
 
 History:
+
+*![generic history] (http://notredameofdepere.com/wp-content/uploads/sites/3/2015/01/history.jpg)
 * ![American History](http://www.newrepublic.com/sites/default/files/migrated/1812-Jackson.jpg)
 * ![World History](http://mrgoethals.weebly.com/uploads/1/6/5/4/16542680/6465901_orig.jpg)
 * ![Mythology](http://www.mrdonn.org/greece_apollo.gif)
