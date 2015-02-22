@@ -1,31 +1,31 @@
 
  * Literature:
 
-   [Opposing Viewpoints--HS](http://solutions.cengage.com/InContext/Opposing-Viewpoints/)
+   HS [Opposing Viewpoints](http://solutions.cengage.com/InContext/Opposing-Viewpoints/)
 
-   [Grammar Practice--all grades](http://classroom.jc-schools.net/basic/la-grammar.html)
+   all grades [Grammar Practice](http://classroom.jc-schools.net/basic/la-grammar.html)
 
-   [Citation Help--MS and HS](http://www.easybib.com)
+   MS and HS [Citation Help](http://www.easybib.com)
 
-   [Spelling games--K3 and 4-6] (http://www.funbrain.com/spell/)
+   K3 and 4-6 [Spelling games] (http://www.funbrain.com/spell/)
 
  * Math:
 
-   [Math Games--K3 and 4-6](http://www.coolmath-games.com)
+   K3 and 4-6 [Math Games](http://www.coolmath-games.com)
 
-   [Math Practice--all grades](http://www.ixl.com/math/)
+   all grades [Math Practice](http://www.ixl.com/math/)
 
-   [Calculus Practice--HS](http://www.calculus.org)
+   HS [Calculus Practice](http://www.calculus.org)
 
  * Science:
 
-   [Virtual Surgery!--4-6 to HS](http://www.edheads.org)
+   4-6 to HS [Virtual Surgery](http://www.edheads.org)
 
-   [Science News--MS and HS](http://www.sciencedaily.com)
+   MS and HS [Science News](http://www.sciencedaily.com)
 
-   [Science Study Materials (Cliff Notes)--MS and HS](http://www.cliffsnotes.com/sciences)
+   MS and HS [Science Study Materials (Cliff Notes)](http://www.cliffsnotes.com/sciences)
 
-   [Science games--all grades] (http://www.learninggamesforkids.com/science_games.html)
+   all grades [Science games] (http://www.learninggamesforkids.com/science_games.html)
 
  * Computing (MS to HS):
 
@@ -73,8 +73,8 @@
 
  * History:
 
-   [Khan Academy videos--MS and HS](https://www.khanacademy.org/humanities/history)
+   MS and HS [Khan Academy videos](https://www.khanacademy.org/humanities/history)
 
-   [History Games--all games](http://playinghistory.org)
+  all grades [History Games](http://playinghistory.org)
 
-   [History Materials for Kids--K3 and 4-6](http://www.historyforkids.net)
+   K3 and 4-6 [History Materials for Kids](http://www.historyforkids.net)
