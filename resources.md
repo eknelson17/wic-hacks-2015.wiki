@@ -67,6 +67,8 @@ k-3 resouces [Scholastic's Guide to Kindergarten](http://www.scholastic.com/pare
 
    Python Video [Microsoft Virtual Academy Python for Beginners](http://www.microsoftvirtualacademy.com/training-courses/introduction-to-programming-with-python)
 
+   PUT THIS ON THE ENTIRE PAGE [Overview of the importance of Programming](https://www.youtube.com/watch?v=nKIu9yen5nc)
+
  * World Languages (MS to HS):
 
    [Spanish flashcards](http://www.studystack.com/Spanish)
