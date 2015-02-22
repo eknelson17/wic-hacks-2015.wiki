@@ -32,6 +32,8 @@ k-3 resouces [Scholastic's Guide to Kindergarten](http://www.scholastic.com/pare
 
    HS [Calculus Games](http://www.sporcle.com/games/tags/calculus)
 
+   HS [Calculus Video](https://www.youtube.com/watch?v=QEsoUxt2Zig&list=PLAhS-SH38waoD6CCufagIYSObVrF2InNv)
+
 
  * Science:
 
