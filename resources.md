@@ -71,12 +71,6 @@
 
    [Roman culture] (http://www.crystalinks.com/romeculture.html)
 
-   [Italian Flashcards](http://www.studystack.com/Italian)
-
-   [Italian games] (http://www.education.vic.gov.au/languagesonline/italian/italian.htm)
-
-   [Italian culture] (http://www.crystalinks.com/romeculture.html)
-
  * History:
 
    [Khan Academy videos](https://www.khanacademy.org/humanities/history)
