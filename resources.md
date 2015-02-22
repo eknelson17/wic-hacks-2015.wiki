@@ -111,6 +111,8 @@ k-3 resouces [Scholastic's Guide to Kindergarten](http://www.scholastic.com/pare
 
  * History:
 
+   HS [resource materials] (http://www.besthistorysites.net/index.php/general-resources)
+
    K3 to 4-6 [Geography for Kids] (http://www.ducksters.com/geography/)
 
    MS and HS [Khan Academy videos](https://www.khanacademy.org/humanities/history)
