@@ -1,3 +1,4 @@
+k-3 resouces [Scholastic's Guide to Kindergarten](http://www.scholastic.com/parents/resources/collection/what-to-expect-grade/guide-to-kindergarten)
 
  * Literature:
 
